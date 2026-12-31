@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>andrea</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/desktop.css">
+    <link rel="stylesheet" href="css/tablet.css" media="(max-width: 1199px)">
+    <link rel="stylesheet" href="css/mobile.css" media="(max-width: 767px)">
+    <link rel="stylesheet" href="css/small.css" media="(max-width: 480px)">
+</head>
+
+<body>
+
+    <nav>
+        <a href="#" class="logo">colorlib<span>.</span></a>
+        <ul>
+            <li><button class="toggle dropdown active" aria-expanded="false" aria-controls="menu">Templates</button>
+            </li>
+            <li><button class="toggle dropdown" aria-expanded="false" aria-controls="themes">WordPress themes</button>
+            </li>
+            <li><button class="toggle dropdown" aria-expanded="false" aria-controls="examples">Examples</button></li>
+            <li><a href="#">Guides</a></li>
+            <li><a href="#">Pricing</a></li>
+        </ul>
+
+        <div class="right">
+            <label class="search">
+                <svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true">
+                    <circle cx="11" cy="11" r="8" />
+                    <path d="M17 17l5 5" />
+                </svg>
+                <input type="text" id="search" placeholder="Search templates, themes..." aria-label="Search">
+                <kbd>Ctrl K</kbd>
+            </label>
+            <button class="mobile-search-button" type="button" aria-label="Open search" aria-expanded="false" aria-controls="search-panel">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m16 16 5 5"></path></svg>
+            </button>
+
+            <a href="https://colorlib.com/checkout/my-account/">
+                <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true">
+                    <circle cx="12" cy="7" r="5" />
+                    <path d="M3 22c0-5 4-7 9-7s9 2 9 7" />
+                </svg>
+                Account
+            </a>
+        </div>
+        <button class="mobile-menu-button" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav-panel">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"></path></svg>
+        </button>
+        <div class="mobile-nav-panel" id="mobile-nav-panel" hidden>
+            <a href="#andrea-section">Home</a>
+            <details data-mobile-dropdown="menu"><summary>Website templates</summary><div class="mobile-dropdown-content"></div></details>
+            <details data-mobile-dropdown="forms"><summary>Forms and page parts</summary><div class="mobile-dropdown-content"></div></details>
+            <details data-mobile-dropdown="themes"><summary>WordPress themes</summary><div class="mobile-dropdown-content"></div></details>
+            <details data-mobile-dropdown="examples"><summary>Website examples</summary><div class="mobile-dropdown-content"></div></details>
+            <a href="#">Guides</a>
+            <a href="#licence-section">Pricing</a>
+            <a href="https://colorlib.com/checkout/my-account/">Account</a>
+        </div>
+        <section class="search-panel" id="search-panel" aria-label="Search suggestions" hidden>
+            <div class="search-panel-top">
+                <label class="search-panel-input"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m16 16 5 5"></path></svg><input type="search" placeholder="Search themes, templates and more" aria-label="Search themes and templates"></label>
+                <button type="button" class="search-panel-close">Close</button>
+            </div>
+            <div class="search-panel-body">
+                <h2>Categories</h2>
+                <a class="search-result" href="#similar-templates"><span>Portfolio templates</span><span>91</span></a>
+                <a class="search-result" href="#similar-templates"><span>Login forms</span><span>53</span></a>
+                <a class="search-result" href="#similar-templates"><span>Education templates</span><span>44</span></a>
+                <a class="search-result" href="#similar-templates"><span>Restaurant templates</span><span>42</span></a>
+                <a class="search-result" href="#similar-templates"><span>Charity and non-profit templates</span><span>38</span></a>
+                <a class="search-result" href="#similar-templates"><span>Blog templates</span><span>58</span></a>
+                <h2>Themes</h2>
+                <a class="search-result search-product" href="#themes"><img src="assets/image1.png" alt=""><span>ABC Book</span><span>Shopify, Free</span></a>
+                <a class="search-result search-product" href="#themes"><img src="assets/image2.png" alt=""><span>Academia</span><span>Free</span></a>
+                <h2>Website templates</h2>
+                <a class="search-result search-product" href="#similar-templates"><img src="assets/opium.png" alt=""><span>Newsbox</span><span>$19</span></a>
+                <a class="search-result search-product" href="#similar-templates"><img src="assets/fantom.png" alt=""><span>Lawyerlegal</span><span>$19</span></a>
+            </div>
+        </section>
+        <div class="menu" id="menu" hidden>
+            <div class="featured">
+                <h3>Website templates</h3>
+                <ul>
+                    <li><a href="#">All website templates<span>1,147</span></a></li>
+                    <li><a href="#">Free website templates<span>35</span></a></li>
+                    <li><a href="#">Bootstrap 5<span>994</span></a></li>
+                    <li><a href="#">Tailwind CSS<span>87</span></a></li>
+                    <li><a href="#">Astro<span>87</span></a></li>
+                </ul>
+            </div>
+            <div>
+                <h3>By industry</h3>
+                <ul>
+                    <li><a href="#">Education<span>44</span></a></li>
+                    <li><a href="#">Restaurant<span>42</span></a></li>
+                    <li><a href="#">Charity and non-profit<span>38</span></a></li>
+                    <li><a href="#">eCommerce<span>55</span></a></li>
+                    <li><a href="#">Beauty<span>27</span></a></li>
+                    <li><a href="#">Medical<span>33</span></a></li>
+                    <li><a href="#">Lawyer<span>23</span></a></li>
+                    <li><a href="#">Real estate<span>40</span></a></li>
+                    <li><a href="#">Business<span>363</span></a></li>
+                </ul>
+            </div>
+            <div>
+                <h3>By type</h3>
+                <ul>
+                    <li><a href="#">Portfolio<span>91</span></a></li>
+                    <li><a href="#">Blog<span>58</span></a></li>
+                    <li><a href="#">One page<span>88</span></a></li>
+                    <li><a href="#">Directory<span>37</span></a></li>
+                    <li><a href="#">Magazine and news<span>36</span></a></li>
+                    <li><a href="#">Personal<span>54</span></a></li>
+                    <li><a href="#">Landing page<span>93</span></a></li>
+                    <li><a href="#">Job board<span>16</span></a></li>
+                    <li><a href="#">Creative<span>54</span></a></li>
+                </ul>
+            </div>
+            <div>
+                <h3>Forms and page parts</h3>
+                <ul>
+                    <li><a href="#">Login forms<span>53</span></a></li>
+                    <li><a href="#">Coming soon pages<span>33</span></a></li>
+                    <li><a href="#">404 pages<span>30</span></a></li>
+                    <li><a href="#">Sidebars<span>20</span></a></li>
+                    <li><a href="#">Contact forms<span>42</span></a></li>
+                    <li><a href="#">Form wizards<span>30</span></a></li>
+                    <li><a href="#">Registration forms<span>48</span></a></li>
+                    <li><a href="#">Tables<span>25</span></a></li>
+                    <li><a href="#" class="all">All 738 forms and parts</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="menu showcase" id="themes" hidden>
+            <div>
+                <h3>What are you building?</h3>
+                <ul>
+                    <li><a href="#">Business</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">Shop</a></li>
+                    <li><a href="#">Restaurant</a></li>
+                    <li><a href="#">Hotel</a></li>
+                    <li><a href="#">Portfolio</a></li>
+                    <li><a href="#">Clinic</a></li>
+                    <li><a href="#">Charity</a></li>
+                    <li><a href="#">Real estate</a></li>
+                    <li><a href="#" class="all">All 50 themes</a></li>
+                    <li><a href="#" class="all">All theme collections</a></li>
+                </ul>
+            </div>
+            <a href="#" class="card">
+                <img src="assets/image1.png" alt="">
+                <strong>Unapp</strong>
+                <p>A block theme for the Site Editor.</p>
+            </a>
+            <a href="#" class="card">
+                <img src="assets/image2.png" alt="">
+                <strong>Tyche</strong>
+                <p>A free WooCommerce shop theme.</p>
+            </a>
+            <a href="#" class="card">
+                <img src="assets/image3.png" alt="">
+                <strong>Pato</strong>
+                <p>Restaurant starters for cafés and bistros.</p>
+            </a>
+        </div>
+        <div class="menu examples-menu" id="examples" hidden>
+            <ul>
+                <li><a href="#">Built with a platform<span>50</span></a></li>
+                <li><a href="#">Creative  portfolio<span>36</span></a></li>
+                <li><a href="#">Design styles & page types<span>24</span></a></li>
+                <li><a href="#">Food & drink<span>20</span></a></li>
+                <li><a href="#">Home services & trades<span>19</span></a></li>
+                <li><a href="#">Beauty, fitness & wellness<span>17</span></a></li>
+            </ul>
+            <ul>
+                <li><a href="#">Professional services<span>17</span></a></li>
+                <li><a href="#">Education<span>14</span></a></li>
+                <li><a href="#">Health & medical<span>14</span></a></li>
+                <li><a href="#">Retail, fashion & brands<span>11</span></a></li>
+                <li><a href="#">Business, SaaS & startups<span>10</span></a></li>
+                <li><a href="#">Hospitality, travel & events<span>10</span></a></li>
+            </ul>
+            <ul>
+                <li><a href="#">Agencies & studios<span>9</span></a></li>
+                <li><a href="#">Publishing, blogs & media<span>9</span></a></li>
+                <li><a href="#">Design resources<span>5</span></a></li>
+                <li><a href="#">Nonprofit, church & community<span>4</span></a></li>
+                <li><a href="#">Pets & animals<span>4</span></a></li>
+                <li><a href="#">Automotive<span>3</span></a></li>
+            </ul>
+            <ul class="platform-list">
+                <li><a href="#">By platform</a></li>
+                <li><a href="#">WordPress</a></li>
+                <li><a href="#">Squarespace</a></li>
+                <li><a href="#">Webflow</a></li>
+                <li><a href="#">Wix</a></li>
+                <li><a href="#">Shopify</a></li>
+                <li><a href="#">Google Sites</a></li>
+                <li><a href="#" class="all">All 276 collections</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="template-page">
+        <div class="template-toolbar" id="andrea-section">
+            <div class="breadcrumbs" role="navigation" aria-label="Breadcrumb">
+                <a href="#">Home</a><span>/</span><a href="#">Website templates</a><span>/</span><a
+                    href="#">Blog</a><span>/</span><span aria-current="page">Andrea</span>
+            </div>
+            <div class="template-pagination">
+                <a class="template-prev" href="#"><span aria-hidden="true">‹</span>Alime</a>
+                <a class="template-prev" href="#">All 58</a><a class="template-prev" href="#">Farmie<span
+                        aria-hidden="true">›</span></a><a href="#" aria-label="Next template"></a>
+            </div>
+        </div>
+        <nav class="template-section-nav" aria-label="Template sections">
+            <a class="section-logo" href="#andrea-section">colorlib<span>.</span></a>
+            <div class="section-links">
+                <a data-section-link href="#andrea-section">Andrea</a>
+                <a data-section-link href="#preview-section">Preview</a>
+                <a data-section-link href="#description">Description</a>
+                <a data-section-link href="#what-you-get">What you get</a>
+                <a data-section-link href="#whats-new">What’s new</a>
+                <a data-section-link href="#licence-section">Licence</a>
+                <a data-section-link href="#questions">Questions</a>
+            </div>
+            <a class="section-action-preview" href="#preview-section"><span aria-hidden="true">◎</span> Preview</a>
+            <a class="section-action-buy" href="#license-options">Buy</a>
+            <div class="section-tools">
+                <a href="#search" aria-label="Search"><svg viewBox="0 0 24 24" aria-hidden="true">
+                        <circle cx="11" cy="11" r="7"></circle>
+                        <path d="m16 16 5 5"></path>
+                    </svg></a>
+                <button type="button" aria-label="Open menu"><svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg></button>
+            </div>
+        </nav>
+
+        <div class="template-layout">
+            <div class="template-left-column">
+                <section class="template-preview" id="preview-section" aria-label="Andrea template preview">
+                    <div class="preview-image-wrap">
+                        <img class="preview-image" src="assets/andreapreview.png" alt="Andrea blog template preview">
+                        <a class="show-preview" href="assets/andreapreview.png" target="_blank" rel="noopener">Show
+                            preview</a>
+                        <p class="preview-image-caption">Preview the Andrea blog template.</p>
+                    </div>
+                </section>
+                <section class="template-description" id="description">
+                    <h2>Description</h2>
+                    <p>Andrea is a creative Bootstrap blog website template. You can use it for fashion, travel,
+                        lifestyle, food, sports or any other topic. Create a niche blog or a general site where you
+                        share news from different industries, and give your articles a home of their own.</p>
+                    <p>Andrea is responsive, adjusts to all devices and works in all popular web browsers. It comes with
+                        home, fashion, travel, about, contact and single post pages. Use Andrea as it is, or customize
+                        it and make it yours. Its clean, minimal look suits most tastes.</p>
+                    <p class="description-meta">Posted September 29, 2026 by <a href="#">Aigars Silkalns</a></p>
+                </section>
+                <section class="template-description" id="what-you-get">
+                    <h2>What you get</h2>
+                    <ul class="included-list">
+                        <li>Built with Bootstrap 5, no jQuery</li>
+                        <li>Updates and support for 1 year</li>
+                        <li>Use on up to 5 domains</li>
+                        <li class="excluded">Not included: the demo photos. They are for the preview only, so use your
+                            own.</li>
+                    </ul>
+                </section>
+                <section class="template-description" id="whats-new">
+                    <h2>What's new in 3.0</h2>
+                    <ul class="changes-list">
+                        <li>Bootstrap 5.3 compiled from Sass, and no jQuery: the menu and footer year are plain
+                            JavaScript, and unused plugins such as Owl Carousel, Magnific Popup and AOS are gone. Build
+                            with npm run build.</li>
+                        <li>A lighter home page: 3.7 MB and 53 requests before, 1.1 MB and 23 requests now. Every photo
+                            has an AVIF version with the JPEG as the fallback.</li>
+                        <li>No third-party requests: Poppins, Lora and Abril Fatface are self-hosted, four icon fonts
+                            are replaced by inline SVG icons, and the contact page map (OpenStreetMap, no API key) loads
+                            only when the visitor clicks Show map.</li>
+                    </ul>
+                    <details class="more-changes">
+                        <summary>Show 4 more changes</summary>
+                        <ul class="changes-list">
+                            <li>Working forms: contact and comment forms send through php/send-email.php and newsletter
+                                forms through php/subscribe.php, with validation, a spam trap and a message in the page.
+                            </li>
+                            <li>Accessibility: a skip link, one h1 per page, a real menu button that closes with Esc,
+                                labelled form fields, a visible focus ring and WCAG AA text contrast.</li>
+                            <li>No full-screen preloader: each page shows at once.</li>
+                            <li>Fixed: the sidebar newsletter had no submit button, post titles and Read More links led
+                                nowhere, and on phones the post text touched the screen edge.</li>
+                        </ul>
+                    </details>
+                </section>
+                <section class="template-description" id="licence-section">
+                    <h2>Licence and pricing</h2>
+                    <div class="licence-table-wrap">
+                        <table class="licence-table">
+                            <thead>
+                                <tr>
+                                    <th scope="col"></th>
+                                    <th scope="col">This template</th>
+                                    <th scope="col">All templates</th>
+                                    <th scope="col">Lifetime</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <th scope="row">Price</th>
+                                    <td>$19 once</td>
+                                    <td>$129 a year</td>
+                                    <td>$349 once</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row">Domains</th>
+                                    <td>Up to 5</td>
+                                    <td>Unlimited</td>
+                                    <td>Unlimited</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row">Templates</th>
+                                    <td>Andrea</td>
+                                    <td>All, new ones too</td>
+                                    <td>All, new ones too</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row">Updates and support</th>
+                                    <td>1 year</td>
+                                    <td>1 year</td>
+                                    <td>For life</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row">Colorlib credit</th>
+                                    <td>You may remove it</td>
+                                    <td>You may remove it</td>
+                                    <td>You may remove it</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <p class="licence-note">All three cover your own and your clients’ websites. <a href="#">Read the
+                            licence</a></p>
+                </section>
+                <section class="template-description questions-section" id="questions">
+                    <h2>Questions</h2>
+                    <div class="faq-list">
+                        <details>
+                            <summary>Can I use one template for several clients?</summary>
+                            <p>Yes. A single template licence covers up to 5 domains. All Templates and Lifetime have no
+                                domain limit.</p>
+                        </details>
+                        <details>
+                            <summary>What happens when my All Templates plan ends?</summary>
+                            <p>You can keep using the templates on the websites you built while it was active. You won’t
+                                get updates, support or new templates unless you renew.</p>
+                        </details>
+                        <details>
+                            <summary>Can I turn a template into a WordPress theme?</summary>
+                            <p>Yes, for your own or a client’s website. You may not sell that theme or give it away as a
+                                theme.</p>
+                        </details>
+                        <details>
+                            <summary>Can I put my project on GitHub?</summary>
+                            <p>In a private repository, yes. In a public one, others could download the template’s
+                                source files, so no.</p>
+                        </details>
+                        <details>
+                            <summary>Can I use the photos from the demo?</summary>
+                            <p>No. They are there for the preview only, so replace them with your own images before you
+                                publish.</p>
+                        </details>
+                    </div>
+                </section>
+            </div>
+            <aside class="purchase-card">
+                <h1>Andrea</h1>
+                <p class="template-kind">Blog website template</p>
+                <p class="template-meta">By Colorlib · Updated October 2026 · v3.0.1</p>
+                <div class="purchase-options" id="license-options" role="radiogroup" aria-label="License options">
+                    <label class="purchase-option selected"><input type="radio" name="license"
+                            checked><span><strong>This template</strong><small>Paid once. Up to 5
+                                domains.</small></span><b>$19</b></label>
+                    <label class="purchase-option"><input type="radio" name="license"><span><strong>All
+                                templates</strong><small>Renews each year until you cancel. Unlimited domains, new
+                                templates included.</small></span><b>$129</b></label>
+                    <label class="purchase-option"><input type="radio"
+                            name="license"><span><strong>Lifetime</strong><small>Paid once. Unlimited domains, no
+                                expiry.</small></span><b>$349</b></label>
+                </div>
+                <button class="buy-button">Buy Andrea for $19</button><button class="live-preview"><span
+                        aria-hidden="true">◎</span> Live preview</button>
+                <a class="compare-licenses" href="#license-options">Compare the licences</a>
+                <div class="purchase-details">
+                    <dl class="template-facts">
+                        <div>
+                            <dt>Built with</dt>
+                            <dd>Bootstrap 5</dd>
+                        </div>
+                        <div>
+                            <dt>Credits</dt>
+                            <dd>Images from Unsplash</dd>
+                        </div>
+                        <div>
+                            <dt>Categories</dt>
+                            <dd><a href="#">Blog</a>, <a href="#">Bootstrap 5</a>, <a href="#">Bootstrap</a>, <a
+                                    href="#">Fashion</a></dd>
+                        </div>
+                    </dl>
+                </div>
+            </aside>
+        </div>
+
+        <section class="similar-templates" id="similar-templates">
+            <div class="similar-heading"><h2>Similar blog templates</h2><a href="#">View all 58 blog templates</a></div>
+            <div class="similar-grid">
+                <article class="similar-card"><img src="assets/opium.png" alt="Opium blog template"><div><h3>Opium</h3><strong>$19</strong></div><p><a href="#">Fashion</a> · Bootstrap 5</p></article>
+                <article class="similar-card"><img src="assets/philosophy.png" alt="Philosophy blog template"><div><h3>Philosophy</h3><strong>$19</strong></div><p><a href="#">Fashion</a> · Bootstrap 5</p></article>
+                <article class="similar-card"><img src="assets/fantom.png" alt="Fantom blog template"><div><h3>Fantom</h3><strong>$19</strong></div><p><a href="#">Fashion</a> · Bootstrap 5</p></article>
+                <article class="similar-card"><img src="assets/ionize.png" alt="Ionize blog template"><div><h3>Ionize</h3><strong>$19</strong></div><p><a href="#">Fashion</a> · Bootstrap 5</p></article>
+                <article class="similar-card"><img src="assets/callie.png" alt="Callie blog template"><div><h3>Callie</h3><strong class="free-label">Free</strong></div><p><a href="#">Fashion</a> · Bootstrap 5</p></article>
+                <article class="similar-card"><img src="assets/shout.png" alt="Shout blog template"><div><h3>Shout</h3><strong>$19</strong></div><p><a href="#">Fashion</a> · Bootstrap 5</p></article>
+                <article class="similar-card"><img src="assets/original.png" alt="Original blog template"><div><h3>Original</h3><strong>$19</strong></div><p><a href="#">Fashion</a> · Bootstrap 5</p></article>
+                <article class="similar-card"><img src="assets/axole.png" alt="Axole blog template"><div><h3>Axole</h3><strong>$19</strong></div><p><a href="#">Fashion</a> · Bootstrap 5</p></article>
+            </div>
+        </section>
+        <section class="featured-in"><h2>Featured in</h2><a href="#">27 Best Free Bootstrap Blog Templates 2026</a></section>
+        <section class="all-templates-promo"><div><h3>All templates, $129 a year</h3><p>Every template and every new one. Unlimited domains while the plan is active.</p></div><a href="#license-options">See the plans</a></section>
+        <footer class="site-footer">
+            <div class="footer-main">
+                <section class="footer-about"><a class="section-logo" href="#andrea-section">colorlib<span>.</span></a><p>Website templates, WordPress themes and web design guides. Founded in 2013 by Aigars Silkalns in Riga, Latvia.</p><div class="footer-socials"><a href="#">X</a><a href="#">GitHub</a><a href="#">Facebook</a><a href="#">Instagram</a><a href="#">LinkedIn</a><a href="#">YouTube</a></div></section>
+                <section><h3>Explore</h3><a href="#">Website Templates</a><a href="#">Bootstrap Templates</a><a href="#">WordPress Themes</a><a href="#">Squarespace Templates</a><a href="#">Website Examples</a></section>
+                <section><h3>Help</h3><a href="#">Support Forum</a><a href="#">Support Policy</a><a href="#licence-section">Licence</a><a href="#">Refund Policy</a><a href="#">My Account &amp; Downloads</a><a href="#">Contact Us</a></section>
+                <section><h3>Company</h3><a href="#">About Colorlib</a><a href="#">Affiliate Disclosure</a><a href="#">Advertise</a><a href="#">Newsletter</a></section>
+            </div>
+            <div class="footer-bottom">© Colorlib. Operated by DiviLab LLC. <a href="#">Privacy Policy</a> · <a href="#">Terms</a> · <a href="#">Cookie settings</a></div>
+        </footer>
+    </main>
+
+    <script>
+        // Ctrl + K focuses the search box
+        document.addEventListener("keydown", function (e) {
+            if (e.ctrlKey && e.key.toLowerCase() === "k") {
+                e.preventDefault();
+                openSearchPanel();
+            }
+        });
+
+        const toggles = document.querySelectorAll(".toggle");
+        const purchaseOptions = document.querySelectorAll(".purchase-option");
+        const buyButton = document.querySelector(".buy-button");
+        const sectionNav = document.querySelector(".template-section-nav");
+        const sectionToolbar = document.querySelector(".template-toolbar");
+        const sectionLinks = [...document.querySelectorAll("[data-section-link]")];
+        const similarSection = document.querySelector("#similar-templates");
+        const sectionTargets = sectionLinks
+            .map(link => document.querySelector(link.getAttribute("href")))
+            .filter(Boolean);
+        let sectionNavRevealAt = sectionToolbar.getBoundingClientRect().bottom + window.scrollY;
+
+        function updateSectionNav() {
+            if (!sectionTargets.length) return;
+
+            const navVisible = window.scrollY >= sectionNavRevealAt;
+            sectionNav.classList.toggle("is-visible", navVisible);
+            const marker = (navVisible ? sectionNav.offsetHeight : 0) + 24;
+            const showActions = similarSection && similarSection.getBoundingClientRect().top <= marker;
+            sectionNav.classList.toggle("show-actions", Boolean(showActions));
+            let current = sectionTargets[0];
+            sectionTargets.forEach(section => {
+                if (section.getBoundingClientRect().top <= marker) current = section;
+            });
+
+            if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2) {
+                current = sectionTargets[sectionTargets.length - 1];
+            }
+            if (similarSection && similarSection.getBoundingClientRect().top <= marker) {
+                current = sectionTargets[0];
+            }
+
+            sectionLinks.forEach(link => {
+                const active = link.getAttribute("href") === `#${current.id}`;
+                link.classList.toggle("active", active);
+                if (active) link.setAttribute("aria-current", "location");
+                else link.removeAttribute("aria-current");
+            });
+        }
+
+        window.addEventListener("scroll", updateSectionNav, { passive: true });
+        window.addEventListener("resize", () => {
+            sectionNavRevealAt = sectionToolbar.getBoundingClientRect().bottom + window.scrollY;
+            updateSectionNav();
+        });
+        updateSectionNav();
+
+        purchaseOptions.forEach(option => {
+            option.querySelector("input").addEventListener("change", () => {
+                purchaseOptions.forEach(item => item.classList.remove("selected"));
+                option.classList.add("selected");
+
+                const label = option.querySelector("strong").textContent;
+                const price = option.querySelector("b").textContent;
+                const product = label === "This template" ? "Andrea" : label;
+                buyButton.textContent = `Buy ${product} for ${price}`;
+            });
+        });
+
+        let timer;
+        let hovered = null;
+
+        // open one panel and close the others (null closes all)
+        function show(active) {
+            clearTimeout(timer);
+            toggles.forEach(t => {
+                const open = t === active;
+                t.setAttribute("aria-expanded", open);
+                document.getElementById(t.getAttribute("aria-controls")).hidden = !open;
+            });
+        }
+
+        toggles.forEach(t => {
+            const panel = document.getElementById(t.getAttribute("aria-controls"));
+            [t, panel].forEach(el => {
+                el.addEventListener("pointerenter", e => {
+                    if (e.pointerType !== "mouse") return;
+                    hovered = t;
+                    show(t);
+                });
+                el.addEventListener("pointerleave", e => {
+                    if (e.pointerType !== "mouse") return;
+                    hovered = null;
+                    timer = setTimeout(() => show(null), 300);
+                });
+            });
+            t.addEventListener("click", () => {
+                const closed = t.getAttribute("aria-expanded") === "false";
+                show(hovered === t || closed ? t : null);
+            });
+        });
+
+        document.addEventListener("click", e => {
+            if (!e.target.closest(".toggle, .menu")) show(null);
+        });
+        document.addEventListener("keydown", e => {
+            if (e.key === "Escape") {
+                show(null);
+                closeSearchPanel();
+                mobileMenuPanel.hidden = true;
+                mobileMenuButton.setAttribute("aria-expanded", "false");
+                mobileMenuButton.setAttribute("aria-label", "Open navigation menu");
+            }
+        });
+
+        const mobileMenuButton = document.querySelector(".mobile-menu-button");
+        const mobileMenuPanel = document.querySelector("#mobile-nav-panel");
+        const searchPanel = document.querySelector("#search-panel");
+        const searchPanelInput = searchPanel.querySelector("input");
+        const primarySearch = document.querySelector("nav:not(.template-section-nav) .search");
+        const primarySearchIcon = primarySearch.querySelector("svg");
+        const searchIconMarkup = primarySearchIcon.innerHTML;
+        const mobileSearchButton = document.querySelector(".mobile-search-button");
+        const mobileSearchIcon = mobileSearchButton.querySelector("svg");
+        const mobileSearchIconMarkup = mobileSearchIcon.innerHTML;
+        primarySearch.setAttribute("role", "button");
+        primarySearch.setAttribute("tabindex", "0");
+        primarySearch.setAttribute("aria-label", "Open search");
+        const openSearchPanel = () => {
+            searchPanel.hidden = false;
+            mobileMenuPanel.hidden = true;
+            mobileMenuButton.setAttribute("aria-expanded", "false");
+            primarySearch.classList.add("is-open");
+            primarySearch.setAttribute("aria-label", "Close search");
+            primarySearch.setAttribute("aria-expanded", "true");
+            primarySearchIcon.innerHTML = '<path d="M6 6l12 12M18 6 6 18"></path>';
+            mobileSearchButton.setAttribute("aria-label", "Close search");
+            mobileSearchButton.setAttribute("aria-expanded", "true");
+            mobileSearchIcon.innerHTML = '<path d="M6 6l12 12M18 6 6 18"></path>';
+            window.setTimeout(() => searchPanelInput.focus(), 0);
+        };
+        const closeSearchPanel = () => {
+            searchPanel.hidden = true;
+            primarySearch.classList.remove("is-open");
+            primarySearch.setAttribute("aria-label", "Open search");
+            primarySearch.setAttribute("aria-expanded", "false");
+            primarySearchIcon.innerHTML = searchIconMarkup;
+            mobileSearchButton.setAttribute("aria-label", "Open search");
+            mobileSearchButton.setAttribute("aria-expanded", "false");
+            mobileSearchIcon.innerHTML = mobileSearchIconMarkup;
+        };
+        primarySearch.addEventListener("click", event => {
+            event.preventDefault();
+            if (searchPanel.hidden) openSearchPanel();
+            else closeSearchPanel();
+        });
+        primarySearch.addEventListener("keydown", event => {
+            if (event.key === "Enter" || event.key === " ") {
+                event.preventDefault();
+                if (searchPanel.hidden) openSearchPanel();
+                else closeSearchPanel();
+            }
+        });
+        mobileSearchButton.addEventListener("click", () => {
+            if (searchPanel.hidden) openSearchPanel();
+            else closeSearchPanel();
+        });
+        searchPanel.querySelector(".search-panel-close").addEventListener("click", () => {
+            closeSearchPanel();
+            searchPanelInput.value = "";
+        });
+        searchPanel.querySelectorAll(".search-result").forEach(link => {
+            link.addEventListener("click", closeSearchPanel);
+        });
+        window.addEventListener("scroll", closeSearchPanel, { passive: true });
+        const mobileDropdownSources = {
+            menu: () => [...document.querySelector("#menu").children],
+            forms: () => [document.querySelector("#menu").lastElementChild],
+            themes: () => [...document.querySelector("#themes").children],
+            examples: () => [...document.querySelector("#examples").children]
+        };
+        document.querySelectorAll("[data-mobile-dropdown]").forEach(item => {
+            const sourceName = item.dataset.mobileDropdown;
+            const content = item.querySelector(".mobile-dropdown-content");
+            mobileDropdownSources[sourceName]().forEach(source => content.append(source.cloneNode(true)));
+        });
+        mobileMenuButton.addEventListener("click", () => {
+            const open = mobileMenuPanel.hidden;
+            mobileMenuPanel.hidden = !open;
+            mobileMenuButton.setAttribute("aria-expanded", String(open));
+            mobileMenuButton.setAttribute("aria-label", open ? "Close navigation menu" : "Open navigation menu");
+            show(null);
+        });
+        document.addEventListener("click", e => {
+            if (!e.target.closest(".mobile-menu-button, #mobile-nav-panel")) {
+                mobileMenuPanel.hidden = true;
+                mobileMenuButton.setAttribute("aria-expanded", "false");
+                mobileMenuButton.setAttribute("aria-label", "Open navigation menu");
+            }
+            if (!e.target.closest("#search-panel, nav:not(.template-section-nav) .search, .mobile-search-button")) closeSearchPanel();
+        });
+    </script>
+
+</body>
+
+</html>
