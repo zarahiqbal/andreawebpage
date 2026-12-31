@@ -468,17 +468,8 @@ nav {
   color: #17171c;
   background: #f3eff8;
 }
-.template-pagination .template-prev:not(:first-child) {
-  padding: 0;
-  border-radius: 0;
-}
-.template-pagination .template-prev:not(:first-child):hover,
-.template-pagination .template-prev:not(:first-child):focus-visible {
-  color: #4b3a78;
-  background: transparent;
-}
-.template-pagination .template-prev:nth-child(3) span { display: none; }
-.template-pagination a:last-child::before { content: "›"; }
+
+
 
 .template-layout {
   display: grid;
